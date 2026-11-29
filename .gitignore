@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets (never commit these)
+.env
+.streamlit/secrets.toml
+
+# NOTE: models/ and reports/ are deliberately NOT ignored.
+# The deployed app needs models/brewcast_model.joblib and the report figures.

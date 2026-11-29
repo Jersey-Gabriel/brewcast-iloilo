@@ -1,0 +1,7 @@
+# Everything in requirements.txt PLUS tools for the notebook, tests and CI.
+-r requirements.txt
+pytest==9.2.0
+jupyter
+ipykernel
+nbformat
+nbconvert

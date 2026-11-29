@@ -1,0 +1,470 @@
+{
+  "app_name": "BrewCast",
+  "created_utc": "2026-11-29T03:17:39+00:00",
+  "model": {
+    "key": "mlr_log",
+    "label": "Multiple Linear Regression (log target)",
+    "family": "baseline",
+    "notes": "Same OLS, but fitted on log(cups) so effects are multiplicative.",
+    "hyperparameters": {},
+    "selection_rule": "lowest mean cross-validated MAE on the 2023-2024 expanding-window folds"
+  },
+  "feature_columns": [
+    "branch",
+    "is_weekend",
+    "is_holiday",
+    "dinagyang_period",
+    "school_in_session",
+    "promo_running",
+    "nearby_event",
+    "rainfall_mm",
+    "avg_temp_c",
+    "days_since_start"
+  ],
+  "target": "cups_sold",
+  "data": {
+    "source": "S4_iloilo_coffee_shop_daily_sales.csv (synthetic, instructor-provided, CS 105)",
+    "rows": 4384,
+    "date_min": "2023-01-01",
+    "date_max": "2025-12-31",
+    "branches": [
+      "City Proper",
+      "Jaro",
+      "Mandurriao",
+      "Molo"
+    ],
+    "synthetic": true,
+    "train_period": [
+      "2023-01-01",
+      "2024-12-31"
+    ],
+    "test_period": [
+      "2025-01-01",
+      "2025-12-31"
+    ],
+    "deployed_model_trained_on": [
+      "2023-01-01",
+      "2025-12-31"
+    ]
+  },
+  "test_metrics": {
+    "MAE": 18.151315824785303,
+    "RMSE": 23.54741667507673,
+    "R2": 0.8816079983392979,
+    "MAPE_%": 6.398522249800198,
+    "Bias": -0.7189864336666709
+  },
+  "interval": {
+    "level": 0.8,
+    "log_lower": -0.10359356210565103,
+    "log_upper": 0.09531580658057173,
+    "test_coverage": 0.7965753424657535
+  },
+  "comparison": [
+    {
+      "key": "mlr_log",
+      "label": "Multiple Linear Regression (log target)",
+      "family": "baseline",
+      "cv_MAE": 16.3522255288,
+      "cv_MAE_std": 2.3898316458,
+      "cv_RMSE": 21.0740358942,
+      "cv_R2": 0.8487849906,
+      "cv_MAPE_%": 6.335266346,
+      "cv_Bias": 0.4769352124,
+      "test_MAE": 18.1513158248,
+      "test_RMSE": 23.5474166751,
+      "test_R2": 0.8816079983,
+      "test_MAPE_%": 6.3985222498,
+      "test_Bias": -0.7189864337
+    },
+    {
+      "key": "gb",
+      "label": "Gradient Boosting",
+      "family": "ensemble",
+      "cv_MAE": 17.1898721631,
+      "cv_MAE_std": 2.7948221164,
+      "cv_RMSE": 22.5574226522,
+      "cv_R2": 0.8282933504,
+      "cv_MAPE_%": 6.5760389463,
+      "cv_Bias": -1.5964166877,
+      "test_MAE": 23.7824436916,
+      "test_RMSE": 30.7135408654,
+      "test_R2": 0.798583242,
+      "test_MAPE_%": 7.8782424863,
+      "test_Bias": -16.2228891592
+    },
+    {
+      "key": "mlr",
+      "label": "Multiple Linear Regression (baseline)",
+      "family": "baseline",
+      "cv_MAE": 17.437625184,
+      "cv_MAE_std": 2.4490592837,
+      "cv_RMSE": 22.641982223,
+      "cv_R2": 0.826898122,
+      "cv_MAPE_%": 6.8083933705,
+      "cv_Bias": 1.6855570035,
+      "test_MAE": 19.4735978725,
+      "test_RMSE": 25.3163445583,
+      "test_R2": 0.8631521996,
+      "test_MAPE_%": 6.8329158796,
+      "test_Bias": -1.2355046363
+    },
+    {
+      "key": "hybrid_gb",
+      "label": "Hybrid: Log-Trend + Gradient Boosting",
+      "family": "hybrid",
+      "cv_MAE": 19.2718053385,
+      "cv_MAE_std": 4.396203591,
+      "cv_RMSE": 24.8921520327,
+      "cv_R2": 0.7902194297,
+      "cv_MAPE_%": 7.2213205777,
+      "cv_Bias": -6.524449237,
+      "test_MAE": 20.3672224768,
+      "test_RMSE": 26.2012378363,
+      "test_R2": 0.8534184045,
+      "test_MAPE_%": 6.9343617098,
+      "test_Bias": -10.7343485489
+    },
+    {
+      "key": "rf",
+      "label": "Random Forest",
+      "family": "ensemble",
+      "cv_MAE": 20.3537556863,
+      "cv_MAE_std": 3.1519018722,
+      "cv_RMSE": 26.8379187248,
+      "cv_R2": 0.7572610817,
+      "cv_MAPE_%": 7.7190205201,
+      "cv_Bias": -4.9051166881,
+      "test_MAE": 26.5753700455,
+      "test_RMSE": 34.6046689311,
+      "test_R2": 0.7443150162,
+      "test_MAPE_%": 8.7989497893,
+      "test_Bias": -18.370895595
+    },
+    {
+      "key": "hybrid_rf",
+      "label": "Hybrid: Log-Trend + Random Forest",
+      "family": "hybrid",
+      "cv_MAE": 20.431195934,
+      "cv_MAE_std": 4.8520184806,
+      "cv_RMSE": 26.2387927637,
+      "cv_R2": 0.7676343076,
+      "cv_MAPE_%": 7.6774170544,
+      "cv_Bias": -6.847025978,
+      "test_MAE": 21.0522308615,
+      "test_RMSE": 27.4346311372,
+      "test_R2": 0.8392932655,
+      "test_MAPE_%": 7.1362717046,
+      "test_Bias": -10.9948420593
+    }
+  ],
+  "permutation_importance": [
+    {
+      "feature": "branch",
+      "importance_mean": 31.8212316498,
+      "importance_std": 0.7984331725,
+      "label": "Branch"
+    },
+    {
+      "feature": "is_weekend",
+      "importance_mean": 14.5193275967,
+      "importance_std": 0.3798864592,
+      "label": "Weekend"
+    },
+    {
+      "feature": "school_in_session",
+      "importance_mean": 8.1184935332,
+      "importance_std": 0.291775623,
+      "label": "School in session"
+    },
+    {
+      "feature": "avg_temp_c",
+      "importance_mean": 7.003135775,
+      "importance_std": 0.1648894877,
+      "label": "Temperature"
+    },
+    {
+      "feature": "dinagyang_period",
+      "importance_mean": 5.6125718586,
+      "importance_std": 0.1773050162,
+      "label": "Dinagyang festival"
+    },
+    {
+      "feature": "promo_running",
+      "importance_mean": 5.4348239015,
+      "importance_std": 0.2765062156,
+      "label": "Promotion running"
+    },
+    {
+      "feature": "rainfall_mm",
+      "importance_mean": 4.0280055075,
+      "importance_std": 0.1903947113,
+      "label": "Rainfall"
+    },
+    {
+      "feature": "nearby_event",
+      "importance_mean": 2.5872482097,
+      "importance_std": 0.1496171076,
+      "label": "Nearby event"
+    },
+    {
+      "feature": "days_since_start",
+      "importance_mean": 1.7464565472,
+      "importance_std": 0.1222672253,
+      "label": "Long-term growth trend"
+    },
+    {
+      "feature": "is_holiday",
+      "importance_mean": 1.1120717803,
+      "importance_std": 0.1213822319,
+      "label": "Holiday"
+    }
+  ],
+  "effects": [
+    {
+      "term": "branch_Jaro",
+      "label": "Branch: Jaro (vs City Proper)",
+      "coef_log": -0.0962942303,
+      "pct_effect": -9.1803242246,
+      "unit": "if ON / vs reference"
+    },
+    {
+      "term": "branch_Mandurriao",
+      "label": "Branch: Mandurriao (vs City Proper)",
+      "coef_log": 0.1231802818,
+      "pct_effect": 13.1088317186,
+      "unit": "if ON / vs reference"
+    },
+    {
+      "term": "branch_Molo",
+      "label": "Branch: Molo (vs City Proper)",
+      "coef_log": -0.2604491173,
+      "pct_effect": -22.9294629026,
+      "unit": "if ON / vs reference"
+    },
+    {
+      "term": "rainfall_mm",
+      "label": "Rainfall",
+      "coef_log": -0.0062238587,
+      "pct_effect": -0.6204530646,
+      "unit": "per +1 mm"
+    },
+    {
+      "term": "avg_temp_c",
+      "label": "Temperature",
+      "coef_log": -0.0299744015,
+      "pct_effect": -2.9529624186,
+      "unit": "per +1 \u00b0C"
+    },
+    {
+      "term": "days_since_start",
+      "label": "Long-term growth trend",
+      "coef_log": 0.0800687842,
+      "pct_effect": 8.3361583258,
+      "unit": "per +365 days"
+    },
+    {
+      "term": "is_weekend",
+      "label": "Weekend",
+      "coef_log": 0.1849480132,
+      "pct_effect": 20.3155890295,
+      "unit": "if ON / vs reference"
+    },
+    {
+      "term": "is_holiday",
+      "label": "Holiday",
+      "coef_log": 0.1107012411,
+      "pct_effect": 11.7061125008,
+      "unit": "if ON / vs reference"
+    },
+    {
+      "term": "dinagyang_period",
+      "label": "Dinagyang festival",
+      "coef_log": 0.3051908588,
+      "pct_effect": 35.6883951478,
+      "unit": "if ON / vs reference"
+    },
+    {
+      "term": "school_in_session",
+      "label": "School in session",
+      "coef_log": 0.1542864036,
+      "pct_effect": 16.6825021828,
+      "unit": "if ON / vs reference"
+    },
+    {
+      "term": "promo_running",
+      "label": "Promotion running",
+      "coef_log": 0.1515994516,
+      "pct_effect": 16.3694027311,
+      "unit": "if ON / vs reference"
+    },
+    {
+      "term": "nearby_event",
+      "label": "Nearby event",
+      "coef_log": 0.1184948203,
+      "pct_effect": 12.5801042765,
+      "unit": "if ON / vs reference"
+    }
+  ],
+  "feature_ablation": [
+    {
+      "feature_set": "core",
+      "model": "Multiple Linear Regression (log target)",
+      "n_features": 10,
+      "cv_MAE": 16.3522255288,
+      "cv_R2": 0.8487849906
+    },
+    {
+      "feature_set": "core",
+      "model": "Hybrid: Log-Trend + Gradient Boosting",
+      "n_features": 10,
+      "cv_MAE": 19.5619707034,
+      "cv_R2": 0.7851188432
+    },
+    {
+      "feature_set": "core+day_of_week",
+      "model": "Multiple Linear Regression (log target)",
+      "n_features": 11,
+      "cv_MAE": 16.4007802545,
+      "cv_R2": 0.8486194042
+    },
+    {
+      "feature_set": "core+day_of_week",
+      "model": "Hybrid: Log-Trend + Gradient Boosting",
+      "n_features": 11,
+      "cv_MAE": 19.5586229025,
+      "cv_R2": 0.7851708515
+    },
+    {
+      "feature_set": "core+seasonal",
+      "model": "Multiple Linear Regression (log target)",
+      "n_features": 12,
+      "cv_MAE": 16.3649221261,
+      "cv_R2": 0.8484235909
+    },
+    {
+      "feature_set": "core+seasonal",
+      "model": "Hybrid: Log-Trend + Gradient Boosting",
+      "n_features": 12,
+      "cv_MAE": 19.5451589494,
+      "cv_R2": 0.7816187977
+    },
+    {
+      "feature_set": "core+payday",
+      "model": "Multiple Linear Regression (log target)",
+      "n_features": 11,
+      "cv_MAE": 16.3620324456,
+      "cv_R2": 0.8486021823
+    },
+    {
+      "feature_set": "core+payday",
+      "model": "Hybrid: Log-Trend + Gradient Boosting",
+      "n_features": 11,
+      "cv_MAE": 19.6026170177,
+      "cv_R2": 0.7846115033
+    },
+    {
+      "feature_set": "all",
+      "model": "Multiple Linear Regression (log target)",
+      "n_features": 14,
+      "cv_MAE": 16.4195681684,
+      "cv_R2": 0.8481088399
+    },
+    {
+      "feature_set": "all",
+      "model": "Hybrid: Log-Trend + Gradient Boosting",
+      "n_features": 14,
+      "cv_MAE": 19.6198642052,
+      "cv_R2": 0.7813405461
+    }
+  ],
+  "lag_ablation": [
+    {
+      "variant": "without lag features",
+      "model": "Multiple Linear Regression (log target)",
+      "cv_MAE": 16.3452479348,
+      "cv_R2": 0.8487318879
+    },
+    {
+      "variant": "without lag features",
+      "model": "Hybrid: Log-Trend + Gradient Boosting",
+      "cv_MAE": 19.5170343904,
+      "cv_R2": 0.7860067023
+    },
+    {
+      "variant": "with lag_1, lag_7, roll_7",
+      "model": "Multiple Linear Regression (log target)",
+      "cv_MAE": 16.3523608432,
+      "cv_R2": 0.848510069
+    },
+    {
+      "variant": "with lag_1, lag_7, roll_7",
+      "model": "Hybrid: Log-Trend + Gradient Boosting",
+      "cv_MAE": 19.1243652581,
+      "cv_R2": 0.7927647523
+    }
+  ],
+  "climatology": {
+    "1": {
+      "rainfall_mm": 0.6,
+      "avg_temp_c": 26.2
+    },
+    "2": {
+      "rainfall_mm": 0.6,
+      "avg_temp_c": 27.0
+    },
+    "3": {
+      "rainfall_mm": 0.4,
+      "avg_temp_c": 27.9
+    },
+    "4": {
+      "rainfall_mm": 0.4,
+      "avg_temp_c": 28.9
+    },
+    "5": {
+      "rainfall_mm": 0.6,
+      "avg_temp_c": 29.6
+    },
+    "6": {
+      "rainfall_mm": 3.4,
+      "avg_temp_c": 30.0
+    },
+    "7": {
+      "rainfall_mm": 3.5,
+      "avg_temp_c": 29.9
+    },
+    "8": {
+      "rainfall_mm": 4.3,
+      "avg_temp_c": 29.1
+    },
+    "9": {
+      "rainfall_mm": 3.4,
+      "avg_temp_c": 28.1
+    },
+    "10": {
+      "rainfall_mm": 3.8,
+      "avg_temp_c": 27.2
+    },
+    "11": {
+      "rainfall_mm": 0.5,
+      "avg_temp_c": 26.4
+    },
+    "12": {
+      "rainfall_mm": 0.4,
+      "avg_temp_c": 26.1
+    }
+  },
+  "branch_typical_cups": {
+    "City Proper": 279.6669708029197,
+    "Jaro": 253.125,
+    "Mandurriao": 317.5711678832117,
+    "Molo": 215.32755474452554
+  },
+  "versions": {
+    "python": "3.12.3",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4",
+    "joblib": "1.6.0"
+  }
+}

@@ -1,0 +1,13 @@
+mean_test_score,std_test_score,rank_test_score,cv_MAE,params
+-17.189872163051803,2.4997648949005513,1,17.189872163051803,"{'model__subsample': 0.7, 'model__n_estimators': 500, 'model__min_samples_leaf': 10, 'model__max_depth': 2, 'model__learning_rate': 0.03}"
+-17.830406170516873,3.4669009512411044,2,17.830406170516873,"{'model__subsample': 0.7, 'model__n_estimators': 500, 'model__min_samples_leaf': 1, 'model__max_depth': 2, 'model__learning_rate': 0.03}"
+-17.832848697034713,2.393444615814856,3,17.832848697034713,"{'model__subsample': 0.85, 'model__n_estimators': 300, 'model__min_samples_leaf': 5, 'model__max_depth': 2, 'model__learning_rate': 0.1}"
+-17.869949529473185,2.3168108179837943,4,17.869949529473185,"{'model__subsample': 1.0, 'model__n_estimators': 150, 'model__min_samples_leaf': 10, 'model__max_depth': 3, 'model__learning_rate': 0.1}"
+-18.0335523913825,2.7201659927420874,5,18.0335523913825,"{'model__subsample': 1.0, 'model__n_estimators': 300, 'model__min_samples_leaf': 1, 'model__max_depth': 3, 'model__learning_rate': 0.05}"
+-18.92946468198918,2.3302634849529045,6,18.92946468198918,"{'model__subsample': 1.0, 'model__n_estimators': 500, 'model__min_samples_leaf': 5, 'model__max_depth': 4, 'model__learning_rate': 0.05}"
+-19.135840004371666,2.5151813385703803,7,19.135840004371666,"{'model__subsample': 0.85, 'model__n_estimators': 300, 'model__min_samples_leaf': 10, 'model__max_depth': 4, 'model__learning_rate': 0.1}"
+-19.205847090471938,2.6197208481320025,8,19.205847090471938,"{'model__subsample': 0.7, 'model__n_estimators': 500, 'model__min_samples_leaf': 5, 'model__max_depth': 4, 'model__learning_rate': 0.05}"
+-19.465738065206523,2.445424512041985,9,19.465738065206523,"{'model__subsample': 1.0, 'model__n_estimators': 500, 'model__min_samples_leaf': 10, 'model__max_depth': 3, 'model__learning_rate': 0.1}"
+-20.4927816433871,4.22759021870961,10,20.4927816433871,"{'model__subsample': 0.7, 'model__n_estimators': 150, 'model__min_samples_leaf': 10, 'model__max_depth': 3, 'model__learning_rate': 0.03}"
+-20.938023589565258,2.536442454874429,11,20.938023589565258,"{'model__subsample': 0.85, 'model__n_estimators': 500, 'model__min_samples_leaf': 5, 'model__max_depth': 4, 'model__learning_rate': 0.1}"
+-23.787321244336937,5.140541281680904,12,23.787321244336937,"{'model__subsample': 0.7, 'model__n_estimators': 150, 'model__min_samples_leaf': 5, 'model__max_depth': 2, 'model__learning_rate': 0.03}"

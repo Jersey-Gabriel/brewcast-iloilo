@@ -1,0 +1,5 @@
+variant,model,cv_MAE,cv_R2
+without lag features,Multiple Linear Regression (log target),16.345247934775706,0.8487318878586942
+without lag features,Hybrid: Log-Trend + Gradient Boosting,19.51703439036846,0.7860067023263172
+"with lag_1, lag_7, roll_7",Multiple Linear Regression (log target),16.352360843192304,0.848510069019734
+"with lag_1, lag_7, roll_7",Hybrid: Log-Trend + Gradient Boosting,19.124365258089842,0.7927647522595916

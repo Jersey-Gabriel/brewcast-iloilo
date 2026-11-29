@@ -1,0 +1,13 @@
+term,label,coef_log,pct_effect,unit
+branch_Jaro,Branch: Jaro (vs City Proper),-0.09629423029425564,-9.180324224638802,if ON / vs reference
+branch_Mandurriao,Branch: Mandurriao (vs City Proper),0.12318028178248475,13.108831718551839,if ON / vs reference
+branch_Molo,Branch: Molo (vs City Proper),-0.2604491172671651,-22.92946290261445,if ON / vs reference
+rainfall_mm,Rainfall,-0.0062238587359438645,-0.6204530646383044,per +1 mm
+avg_temp_c,Temperature,-0.029974401502942054,-2.9529624186395376,per +1 °C
+days_since_start,Long-term growth trend,0.08006878418695594,8.336158325786602,per +365 days
+is_weekend,Weekend,0.1849480132144115,20.315589029452873,if ON / vs reference
+is_holiday,Holiday,0.11070124106753453,11.706112500758081,if ON / vs reference
+dinagyang_period,Dinagyang festival,0.3051908587566417,35.68839514780324,if ON / vs reference
+school_in_session,School in session,0.1542864036115871,16.682502182775472,if ON / vs reference
+promo_running,Promotion running,0.15159945162016297,16.3694027311426,if ON / vs reference
+nearby_event,Nearby event,0.1184948202910404,12.580104276513527,if ON / vs reference

@@ -1,0 +1,13 @@
+mean_test_score,std_test_score,rank_test_score,cv_MAE,params
+-20.353755686279346,2.819146737821128,1,20.353755686279346,"{'model__n_estimators': 200, 'model__min_samples_leaf': 3, 'model__max_features': 0.5, 'model__max_depth': 16}"
+-20.532925,2.3591404280964627,2,20.532925,"{'model__n_estimators': 200, 'model__min_samples_leaf': 1, 'model__max_features': 0.5, 'model__max_depth': None}"
+-20.577442841444462,2.607409229425116,3,20.577442841444462,"{'model__n_estimators': 200, 'model__min_samples_leaf': 3, 'model__max_features': 0.8, 'model__max_depth': None}"
+-20.76451819555907,2.8407118446946136,4,20.76451819555907,"{'model__n_estimators': 200, 'model__min_samples_leaf': 5, 'model__max_features': 0.8, 'model__max_depth': None}"
+-20.913156591305018,2.8464316925181383,5,20.913156591305018,"{'model__n_estimators': 200, 'model__min_samples_leaf': 5, 'model__max_features': 0.5, 'model__max_depth': None}"
+-20.920811082725045,2.7251264290524073,6,20.920811082725045,"{'model__n_estimators': 200, 'model__min_samples_leaf': 3, 'model__max_features': 1.0, 'model__max_depth': None}"
+-21.35025665344663,3.1128958675279153,7,21.35025665344663,"{'model__n_estimators': 200, 'model__min_samples_leaf': 10, 'model__max_features': 0.8, 'model__max_depth': 16}"
+-21.38308829545172,4.08621416148647,8,21.38308829545172,"{'model__n_estimators': 200, 'model__min_samples_leaf': 3, 'model__max_features': 0.8, 'model__max_depth': 8}"
+-21.539402308175504,4.062195408490419,9,21.539402308175504,"{'model__n_estimators': 200, 'model__min_samples_leaf': 5, 'model__max_features': 0.5, 'model__max_depth': 8}"
+-21.675015920528672,3.1559143112826313,10,21.675015920528672,"{'model__n_estimators': 200, 'model__min_samples_leaf': 10, 'model__max_features': 0.5, 'model__max_depth': 16}"
+-22.18969549022476,4.010415633712472,11,22.18969549022476,"{'model__n_estimators': 400, 'model__min_samples_leaf': 10, 'model__max_features': 0.5, 'model__max_depth': 8}"
+-22.36373258566428,4.238543569914644,12,22.36373258566428,"{'model__n_estimators': 400, 'model__min_samples_leaf': 10, 'model__max_features': 1.0, 'model__max_depth': 8}"

@@ -1,0 +1,15 @@
+# BrewCast - Cafe-inspired theme
+
+[theme]
+base = "light"
+primaryColor = "#795548"
+backgroundColor = "#F8F3EB"
+secondaryBackgroundColor = "#E9DFD2"
+textColor = "#3B241C"
+font = "sans serif"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

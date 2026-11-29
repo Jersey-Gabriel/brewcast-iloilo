@@ -1,0 +1,11 @@
+feature_set,model,n_features,cv_MAE,cv_R2
+core,Multiple Linear Regression (log target),10,16.352225528772298,0.8487849905620845
+core,Hybrid: Log-Trend + Gradient Boosting,10,19.561970703428763,0.7851188431718473
+core+day_of_week,Multiple Linear Regression (log target),11,16.400780254487728,0.8486194041683014
+core+day_of_week,Hybrid: Log-Trend + Gradient Boosting,11,19.55862290250627,0.7851708515152622
+core+seasonal,Multiple Linear Regression (log target),12,16.364922126071598,0.8484235909333572
+core+seasonal,Hybrid: Log-Trend + Gradient Boosting,12,19.545158949377793,0.7816187976956555
+core+payday,Multiple Linear Regression (log target),11,16.36203244564816,0.8486021823450847
+core+payday,Hybrid: Log-Trend + Gradient Boosting,11,19.602617017716735,0.7846115032613588
+all,Multiple Linear Regression (log target),14,16.419568168356175,0.8481088398689117
+all,Hybrid: Log-Trend + Gradient Boosting,14,19.619864205158887,0.7813405460915351
