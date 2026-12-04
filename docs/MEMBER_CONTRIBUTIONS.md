@@ -1,17 +1,35 @@
-# Member contributions
+# Member Contributions
 
-> Required in the Project Proposal deliverable: *"Member's contribution (in percentage, with description of
-> work/task performed)"*. Fill in the real names, percentages and descriptions. Percentages must add up to 100 %.
-> The "Evidence" column should point to files or commits (the instructor checks the GitHub history).
+**Project:** BrewCast — Coffee Shop Demand Forecasting for Iloilo City
 
-| # | Member | Role | Work performed | Evidence (files / commits) | Contribution % |
-|---|---|---|---|---|---|
-| 1 | *(name)* | Data & EDA lead | Data validation, EDA figures and interpretations (notebook §2) | `brewcast/plots.py`, notebook §2 | ___ % |
-| 2 | *(name)* | Preprocessing & features | Leakage check, split design, feature engineering, ablation | `brewcast/features.py`, `brewcast/data.py` | ___ % |
-| 3 | *(name)* | Modeling & tuning | Model zoo, hybrid model, CV, hyper-parameter search | `brewcast/modeling.py`, `brewcast/training.py` | ___ % |
-| 4 | *(name)* | Evaluation & interpretability | Metrics, error analysis, importance, explanations | `brewcast/evaluation.py`, `brewcast/explain.py` | ___ % |
-| 5 | *(name)* | App developer | Streamlit pages, input validation, UX | `streamlit_app.py`, `app_pages/`, `brewcast/inference.py` | ___ % |
-| 6 | *(name)* | Documentation & deployment | Technical report, README, tests, deployment, presentation | `docs/`, `tests/`, README | ___ % |
-| | | | | **Total** | **100 %** |
+**Course:** CS 105 — Machine Learning Model Development and Deployment
 
-*(For a 5-member group, merge roles 1 and 2, or roles 4 and 6.)*
+**Project Developer:** YOUR FULL NAME
+
+**Year and Section:** YOUR YEAR AND SECTION
+
+## Contribution Summary
+
+| Member | Role | Contribution |
+|---|---|---:|
+| Jersey Gabriel E. Alpanghe | Project Developer | 100% |
+| **Total** | | **100%** |
+
+## Work Performed
+
+| Task | Description |
+|---|---|
+| Project conceptualization | Established the project objectives and selected the coffee shop sales dataset. |
+| Project proposal | Prepared the proposed methodology, target users, and application requirements. |
+| AI-assisted development | Directed and reviewed AI-assisted development of the machine learning application. |
+| Application configuration | Configured the local Python environment and launched the Streamlit application. |
+| Debugging | Identified and corrected application rendering issues. |
+| UI customization | Implemented a coffee-inspired color palette, customized graphs, and redesigned the educational disclaimer. |
+| Version control | Created the GitHub repository and uploaded the project source code. |
+| Documentation | Prepared and personalized project documentation and acknowledgments. |
+
+## AI Assistance
+
+Claude and ChatGPT were utilized as development assistance tools. Their respective contributions are documented in `AI_USE_STATEMENT.md`.
+
+The contribution percentage represents the distribution of work among human project members and does not imply that all source code was written manually without AI assistance.

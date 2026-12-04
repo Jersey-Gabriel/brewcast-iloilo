@@ -7,7 +7,16 @@ Development and Deployment** (ISAT-U CCI).
 > ⚠️ **Educational use only.** The data is *synthetic* (provided by the instructor). Predictions are not for real
 > business, financial, academic, agricultural, disaster or medical decisions.
 
-**Live app:** _paste your Streamlit Community Cloud URL here_  ·  **Group:** _names / section_
+## Project Information
+
+- **Developer:** YOUR FULL NAME
+- **Program:** Bachelor of Science in Information Technology
+- **Year and Section:** YOUR YEAR AND SECTION
+- **Institution:** Iloilo Science and Technology University
+- **College:** College of Computing and Informatics
+- **Course:** CS 105 — Machine Learning Model Development and Deployment
+- **Academic Year:** 2026–2027
+- **Live Application:** Pending deployment
 
 ## What it does
 
@@ -68,7 +77,7 @@ brewcast/
 Requires **Python 3.11+** (3.12 tested).
 
 ```bash
-git clone https://github.com/<your-username>/brewcast-iloilo.git
+git clone https://github.com/Jersey-Gabriel/brewcast-iloilo
 cd brewcast-iloilo
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements-dev.txt
@@ -113,3 +122,19 @@ branch or staff quality. Generative-AI assistance is disclosed in [`docs/AI_USE_
 | 4 | Deployed app | link at the top of this README |
 | 5 | Technical report (IMRaD, APA 7) | `docs/` |
 | 6 | Presentation + demo | `docs/PRESENTATION_OUTLINE.md` |
+
+## Acknowledgments
+
+BrewCast was developed as an academic project for CS 105.
+
+- Course instructor — provision of the synthetic dataset
+  and project requirements.
+- Claude (Anthropic) — AI-assisted initial application
+  development, machine learning implementation, and documentation.
+- ChatGPT (OpenAI) — AI-assisted code review, debugging,
+  technical explanations, and user interface customization.
+- Streamlit and the open-source Python community —
+  application framework and machine learning libraries.
+
+Further details regarding AI assistance are provided in
+[AI Use Statement](docs/AI_USE_STATEMENT.md).

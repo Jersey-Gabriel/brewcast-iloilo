@@ -23,7 +23,7 @@ Click through every page and try a bad input (e.g. rainfall = −5) — you shou
    git init -b main
    git add .
    git commit -m "feat: initial BrewCast project"
-   git remote add origin https://github.com/<your-username>/brewcast-iloilo.git
+   git remote add origin https://github.com/Jersey-Gabriel/brewcast-iloilo
    git push -u origin main
    ```
 3. Add the other members under **Settings → Collaborators**. Follow `docs/GITHUB_TEAM_WORKFLOW.md` so every member's commits appear (graded under *Code Quality and Repository*).

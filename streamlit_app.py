@@ -20,3 +20,18 @@ navigation = st.navigation([
     st.Page("app_pages/about_the_model.py", title="About the Model", icon="🧠"),
 ])
 navigation.run()
+
+# Developer information and application branding
+with st.sidebar:
+    st.divider()
+
+    st.markdown("### ☕ BrewCast")
+    st.caption("Better forecasts. Better brews.")
+
+    st.markdown("**Developed by:**")
+    st.caption("Jersey Gabriel E. Alpanghe")
+    st.caption("BSIT 4-A")
+
+    st.caption("BS Information Technology")
+    st.caption("ISAT-U | CS 105")
+    st.caption("Academic Year 2026–2027")
