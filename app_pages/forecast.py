@@ -113,6 +113,24 @@ with right:
         fig.update_layout(height=60 + 46 * len(f), margin=dict(l=0, r=40, t=10, b=30), plot_bgcolor="rgba(0,0,0,0)",
                           xaxis=dict(title="cups added or removed vs a regular day", zeroline=True, zerolinecolor="#888",
                                      gridcolor="#E4E8E5"), yaxis=dict(automargin=True))
+                # Add space for positive and negative bar labels
+        min_effect = min(0, f["cups_effect"].min())
+        max_effect = max(0, f["cups_effect"].max())
+        padding = max(25, (max_effect - min_effect) * 0.45)
+
+        fig.update_xaxes(
+            range=[min_effect - padding, max_effect + padding]
+        )
+
+        # Improve chart text readability
+        fig.update_traces(
+            textfont=dict(size=12, color="#5D4037"),
+            cliponaxis=True
+        )
+
+        fig.update_layout(
+            font=dict(color="#5D4037")
+        )
         st.plotly_chart(fig, width="stretch", config={"displayModeBar": False})
         st.caption("Each bar shows what that factor does on its own. Factors multiply each other, "
                    "so the bars may not add up exactly to the total.")
